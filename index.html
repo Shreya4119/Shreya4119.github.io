@@ -983,6 +983,11 @@
       padding-left: 6px
     }
 
+    .repos a {
+      white-space: nowrap;
+      min-width: 0
+    }
+
     .repos em {
       font-style: normal;
       margin-left: auto;
@@ -1346,7 +1351,7 @@
     .t-stats {
       grid-column: span 5;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       align-items: center;
       padding: 28px 10px
     }
@@ -2028,6 +2033,35 @@
       height: 15px
     }
 
+    .proj-pts {
+      list-style: none;
+      margin: -4px 0 16px;
+      display: grid;
+      gap: 6px
+    }
+
+    .proj-pts li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--text-2);
+      line-height: 1.45
+    }
+
+    .proj-pts li::before {
+      content: "↗";
+      position: absolute;
+      left: 0;
+      color: var(--accent-2);
+      font-size: 11px
+    }
+
+    .proj .proj-note {
+      font-size: 11.5px;
+      color: var(--faint);
+      margin: 12px 0 0
+    }
+
     .proj h3 {
       font-size: 24px;
       font-weight: 500;
@@ -2474,6 +2508,20 @@
     a.bdg:hover {
       border-color: var(--accent);
       transform: translateY(-2px)
+    }
+
+    .bdg .bdg-img {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .25))
+    }
+
+    .bdg .bdg-verify {
+      font-style: normal;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent-2)
     }
 
     .bdg .hex {
@@ -3097,14 +3145,14 @@
             </svg>
             <b>&lt;/&gt;</b>
           </div>
-          <span class="pill"><span class="dot"></span>Open to hybrid &amp; remote work · Freelance</span>
+          <span class="pill"><span class="dot"></span>Open to on-site, hybrid &amp; remote work</span>
         </div>
         <div>
           <span class="eyebrow muted" style="color:var(--muted)">Hello, I'm</span>
           <h1>Shreya <span class="grad">Joshi.</span></h1>
           <h2>Backend &amp; Full-Stack Engineer <span>+</span><br>AI-Powered Applications</h2>
           <p class="lead">I build cloud-native Java &amp; Spring Boot systems, e-commerce stores and AI features that
-            help businesses grow. Open to hybrid work in the Netherlands and remote work worldwide.</p>
+            help businesses grow. Open to on-site or hybrid work in the Netherlands and remote work worldwide.</p>
           <div class="hero-ctas">
             <a href="#projects" class="btn btn-primary" style="padding:14px 22px;font-size:15px">View my work <svg
                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
@@ -3186,7 +3234,7 @@
           </div>
         </div>
         <div class="globe-card">
-          <b>Hybrid in NL · remote worldwide</b>
+          <b>On-site or hybrid in NL · remote worldwide</b>
           <span><span class="dot"></span><span id="clock">Almere · CET</span></span>
           <span class="wx" id="wx" title="Live weather from Open-Meteo">Loading Almere weather…</span>
           <button class="dist-btn" id="distBtn" type="button">How far away are you? <b>↗</b></button>
@@ -3204,9 +3252,11 @@
           </svg></div>
         <div class="repos" id="repos">
           <a href="https://github.com/Shreya4119/mentalist" target="_blank" rel="noopener"><span class="ld"
-              style="background:#b07219"></span>mentalist<em>Java</em></a>
+              style="background:#b07219"></span>Risk Radar<em>Java</em></a>
           <a href="https://github.com/Shreya4119/language-app" target="_blank" rel="noopener"><span class="ld"
-              style="background:#f1e05a"></span>language-app<em>JavaScript</em></a>
+              style="background:#f1e05a"></span>Kosh<em>JavaScript</em></a>
+          <a href="https://github.com/Shreya4119/AI-for-UI-UX" target="_blank" rel="noopener"><span class="ld"
+              style="background:#7c6cff"></span>AI-for-UI-UX<em>Design setup</em></a>
           <a href="https://github.com/Shreya4119/RasikaStitchWork" target="_blank" rel="noopener"><span class="ld"
               style="background:#e34c26"></span>RasikaStitchWork<em>HTML</em></a>
         </div>
@@ -3238,13 +3288,13 @@
             <div class="ln" style="width:80%"></div>
           </div>
           <div class="feat-copy"><small>AI FINANCIAL ANALYSIS</small>
-            <h4>Balance sheets,<br>explained.</h4><i></i>
+            <h4>Spot the red flags<br>before you invest.</h4><i></i>
           </div>
         </div>
         <div class="feat-meta">
           <div><span class="eyebrow" style="font-size:9.5px">Featured project</span>
-            <h3>Mentalist</h3>
-            <p>Upload a company report, get a health score and plain-language insights.</p>
+            <h3>Risk Radar</h3>
+            <p>Reads annual reports like an analyst: health, trends and warning signs. Live now.</p>
           </div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <path d="M5 12h14M13 6l6 6-6 6" />
@@ -3285,7 +3335,6 @@
       <article class="tile t-stats">
         <div class="stat"><b><span data-count="4">0</span><sup>+</sup></b><span>Years of<br>engineering</span></div>
         <div class="stat"><b><span data-count="2">0</span></b><span>Live client<br>stores</span></div>
-        <div class="stat"><b>~<span data-count="50">0</span><sup>%</sup></b><span>Faster APIs<br>via Redis</span></div>
       </article>
 
       <article class="tile t-ai">
@@ -3350,7 +3399,7 @@
             payroll platforms used by thousands of people every day — event-driven pipelines on AWS SQS, secure APIs
             with Spring Security, JWT and OAuth2, and Redis caching that cut response times by about half.</p>
           <p>Today I work as a freelancer from the Netherlands, building e-commerce stores for small businesses and
-            AI-powered applications in Java. Open to hybrid and remote roles, and freelance projects. Full Dutch work
+            AI-powered applications in Java. Open to on-site or hybrid roles in the Netherlands, remote roles worldwide, and freelance projects. Full Dutch work
             authorization — no sponsorship needed.</p>
           <a href="#experience" class="link-arrow">See my experience <span>↗</span></a>
         </div>
@@ -3480,7 +3529,7 @@
         <div class="reveal">
           <span class="eyebrow">08 — Let's work together</span>
           <h2>Have an idea?<br><span class="grad">Let's build it.</span></h2>
-          <p class="lead">Open to hybrid and remote work — roles or freelance projects, hybrid in the Netherlands or remote anywhere.
+          <p class="lead">Open to on-site or hybrid work in the Netherlands and remote work worldwide — full-time roles or freelance projects.
             Tell me what you're working on and I'll reply within two business days.</p>
           <a href="mailto:s.joshi41199@gmail.com" class="mail-big">s.joshi41199@gmail.com <svg viewBox="0 0 24 24"
               fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
@@ -3579,8 +3628,8 @@
     ];
     /* demo: live site URL ('' hides the button) · code: GitHub repo ('' hides the button) */
     const PROJECTS = [
-      { cat: 'ai', label: 'AI · Full-stack', t: 'Mentalist', d: 'Reads a company\'s annual report and explains its financial health in plain language: a 0–100 health score, every ratio with its formula, red flags, and chat answers traced back to the report.', tags: ['Java 21', 'Spring Boot', 'Angular', 'pgvector', 'AWS SQS', 'Redis', 'Gemini / Claude'], glow: '#7c6cff', demo: '', code: 'https://github.com/Shreya4119/mentalist' },
-      { cat: 'web', label: 'Web app · Open source', t: 'Sprak', d: 'A mic-first A1 language-learning app for people who have just moved country — a teacher character guides learners through German and Dutch courses, with nothing leaving the device.', tags: ['JavaScript', 'Vite', 'Web Speech', 'Playwright'], glow: '#2b9bd8', demo: '', code: 'https://github.com/Shreya4119/language-app' },
+      { cat: 'ai', label: 'AI · Full-stack · Live demo', t: 'Risk Radar', d: 'Spot the red flags before you invest. An AI tool that reads company annual reports like an analyst, showing financial health, multi-year trends and warning signs in plain English, for reports from any country.', pts: ['Ratios, a health score and warning-sign scores computed in code, not guessed by AI', 'Ask questions about a report, with page citations', 'Automatic fallback between AI providers (Gemini → Groq)', 'Public-ready: sign-up, daily limits, upload security, 130+ UI tests'], note: 'Educational tool, not financial advice. The live demo may be offline at times.', tags: ['Spring Boot', 'Angular', 'PostgreSQL / pgvector', 'Redis', 'Docker', 'Playwright'], glow: '#4f8a5b', img: 'images/risk-radar.png', alt: 'Risk Radar sign-in page: Spot the red flags before you invest', demo: 'https://desired-bucks-comm-packed.trycloudflare.com/login', code: 'https://github.com/Shreya4119/mentalist' },
+      { cat: 'web', label: 'Web app · Open source', t: 'Kosh', d: 'A mic-first A1 language-learning app for people who have just moved country — a teacher character guides learners through German and Dutch courses, with nothing leaving the device.', tags: ['JavaScript', 'Vite', 'Web Speech', 'Playwright'], glow: '#2b9bd8', demo: '', code: 'https://github.com/Shreya4119/language-app' },
       { cat: 'e-commerce', label: 'E-commerce · Live client', t: 'Rasika Stitch Works', d: 'Online store for an embroidery and textiles business — product catalogue with category filters and search, cart and Razorpay checkout, Firebase sign-in with order history, WhatsApp ordering and an owner admin panel.', tags: ['JavaScript', 'Firebase', 'Razorpay', 'Responsive'], glow: '#ba4d00', img: 'images/rasika-stitch-works.jpg', demo: 'https://shreya4119.github.io/RasikaStitchWork/', code: 'https://github.com/Shreya4119/RasikaStitchWork' },
       { cat: 'e-commerce', label: 'E-commerce · Live client', t: 'Rutushree Collection', d: 'Designed and developed an online clothing store for a client, now live and used by the business to sell to its customers.', tags: ['E-commerce', 'Responsive', 'Live client'], glow: '#c2417a', demo: '', code: '' },
     ];
@@ -3596,7 +3645,7 @@
       {
         date: 'APR 2026 — PRESENT', org: 'FREELANCE · REMOTE, NETHERLANDS', role: 'Freelance Software Engineer', tag: 'NOW',
         d: 'Backend and full-stack development with Java, Spring Boot and Angular, working independently and remotely.',
-        pts: ['Building Mentalist, an AI-powered tool that reads company balance sheets and explains their financial health to help users make better-informed decisions.',
+        pts: ['Built and launched Risk Radar, an AI tool that reads company annual reports and shows financial health, multi-year trends and warning signs in plain English.',
           'Designed and developed two e-commerce websites now used by live clients.']
       },
       {
@@ -3621,12 +3670,12 @@
     /* Simple keyword-based answers for the "Ask my AI assistant" tile.
        Later: replace askAI() with a call to your own RAG/LLM backend. */
     const KB = [
-      { k: ['available', 'availability', 'hire', 'free', 'start', 'when', 'freelance'], a: 'Yes — I\'m open to hybrid and remote work: full-time roles (hybrid in the Netherlands or remote) and freelance projects. Send a few details through the contact form and I\'ll reply within two business days.' },
+      { k: ['available', 'availability', 'hire', 'free', 'start', 'when', 'freelance'], a: 'Yes — I\'m open to on-site or hybrid work in the Netherlands and remote work worldwide, for full-time roles or freelance projects. Send a few details through the contact form and I\'ll reply within two business days.' },
       { k: ['ecommerce', 'e-commerce', 'shop', 'store', 'rasika', 'rutushree'], a: 'I designed and built two live e-commerce stores — Rasika Stitch Works and Rutushree Collection — with catalogue, cart, Razorpay checkout and an owner admin panel.' },
-      { k: ['ai', 'rag', 'llm', 'agent', 'chatbot', 'mentalist', 'spring ai'], a: 'I build AI applications in Java. Mentalist reads company reports and explains their financial health, using Spring Boot, pgvector RAG, AWS SQS and Gemini or Claude.' },
+      { k: ['ai', 'rag', 'llm', 'agent', 'chatbot', 'mentalist', 'risk radar', 'risk', 'spring ai'], a: 'I build AI applications in Java. Risk Radar reads company annual reports and shows financial health, trends and warning signs in plain English, built with Spring Boot, Angular, pgvector RAG and Gemini with Groq as a fallback. It\'s live — see the Projects section.' },
       { k: ['stack', 'tech', 'skill', 'language', 'java', 'spring', 'angular', 'aws'], a: 'Java, Spring Boot, Spring Security, AWS (EC2, RDS, SQS, S3, EKS, Lambda), Redis, PostgreSQL, MySQL, Docker, and Angular with TypeScript and RxJS.' },
       { k: ['experience', 'neeyamo', 'years', 'background', 'work'], a: '4+ years at Neeyamo building Spring Boot microservices for enterprise HR and payroll platforms, then freelancing since April 2026.' },
-      { k: ['where', 'location', 'based', 'netherlands', 'visa', 'sponsor', 'dutch', 'remote'], a: 'I\'m based in Almere, Netherlands, with full Dutch work authorization — no sponsorship needed. I\'m open to hybrid work in the Netherlands and remote work with teams anywhere.' },
+      { k: ['where', 'location', 'based', 'netherlands', 'visa', 'sponsor', 'dutch', 'remote'], a: 'I\'m based in Almere, Netherlands, with full Dutch work authorization — no sponsorship needed. I\'m open to on-site or hybrid work in the Netherlands and remote work with teams anywhere.' },
       { k: ['build', 'do', 'make', 'offer', 'service', 'help'], a: 'Backend APIs and microservices, e-commerce websites, AI and RAG features, AWS migrations and Angular frontends.' },
       { k: ['price', 'rate', 'cost', 'budget', 'charge'], a: 'It depends on scope. Tell me about your project in the contact form and I\'ll send a clear estimate.' },
     ];
@@ -3646,12 +3695,12 @@
     const projCard = (p, i) => `
   <article class="tile proj reveal" data-cat="${p.cat}">
     <div class="proj-shot"><div class="glow" style="background:${p.glow}"></div><div class="bar"><i></i><i></i><i></i></div>
-      ${p.img ? `<a class="shot" href="${p.demo || p.code}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${p.img}" alt="" loading="lazy" width="1200" height="738"></a>` : `<span class="num">0${i + 1}</span>
+      ${p.img ? `<a class="shot" href="${p.demo || p.code}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${p.img}" alt="${p.alt || ''}" loading="lazy" width="1200" height="738"></a>` : `<span class="num">0${i + 1}</span>
       <div class="mock"><div class="side"></div><div class="main"><div class="sq" style="background:${p.glow}"></div><div class="ln"></div><div class="cells"><i></i><i></i><i></i></div></div></div>`}
     </div>
     <div class="proj-body">
       <div class="proj-row"><small>${p.label}</small><div class="proj-links">${p.code ? `<a href="${p.code}" target="_blank" rel="noopener" aria-label="${p.t} source code">${ghIco}</a>` : ''}${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener" aria-label="${p.t} live site">${extIco}</a>` : ''}</div></div>
-      <h3>${p.t}</h3><p>${p.d}</p><div class="tags">${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>${p.demo ? `<a class="link-arrow proj-live" href="${p.demo}" target="_blank" rel="noopener">Visit live site <span>↗</span></a>` : ''}
+      <h3>${p.t}</h3><p>${p.d}</p>${p.pts ? `<ul class="proj-pts">${p.pts.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}<div class="tags">${p.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>${p.demo ? `<a class="link-arrow proj-live" href="${p.demo}" target="_blank" rel="noopener">Visit live site <span>↗</span></a>` : ''}${p.note ? `<p class="proj-note">${p.note}</p>` : ''}
     </div>
   </article>`;
     const MAIN_PROJECTS = PROJECTS.filter(p => p.cat !== 'e-commerce');
@@ -3833,9 +3882,14 @@
       try {
         const repos = await getJSON('https://api.github.com/users/Shreya4119/repos?sort=pushed&per_page=10', 'gh', 30 * 60e3);
         const HIDDEN_REPOS = ['java_notes']; // repos not shown on the portfolio
-        const list = repos.filter(r => !r.fork && !r.archived && !HIDDEN_REPOS.includes(r.name)).slice(0, 4); if (!list.length) return;
+        const REPO_NAMES = { mentalist: 'Risk Radar', 'risk-radar': 'Risk Radar', 'language-app': 'Kosh', kosh: 'Kosh' }; // shown instead of the repo name
+        const REPO_LABELS = { 'AI-for-UI-UX': 'Design setup' }; // small label next to the name
+        const PINNED_REPOS = ['mentalist', 'risk-radar', 'language-app', 'kosh', 'AI-for-UI-UX']; // always shown first, in this order
+        const visible = repos.filter(r => !r.fork && !r.archived && !HIDDEN_REPOS.includes(r.name));
+        const rank = r => { const i = PINNED_REPOS.indexOf(r.name); return i < 0 ? 99 : i };
+        const list = visible.sort((a, b) => rank(a) - rank(b)).slice(0, 4); if (!list.length) return;
         const esc = x => String(x).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-        $('#repos').innerHTML = list.map(r => `<a href="${esc(r.html_url)}" target="_blank" rel="noopener" title="${esc(r.description || '')}"><span class="ld" style="background:${LANG_COLORS[r.language] || '#9a9aa3'}"></span>${esc(r.name)}<em>${r.stargazers_count ? '★ ' + r.stargazers_count + ' · ' : ''}${ago(r.pushed_at)}</em></a>`).join('');
+        $('#repos').innerHTML = list.map(r => `<a href="${esc(r.html_url)}" target="_blank" rel="noopener" title="${esc(r.description || '')}"><span class="ld" style="background:${LANG_COLORS[r.language] || '#9a9aa3'}"></span>${esc(REPO_NAMES[r.name] || r.name)}<em>${REPO_LABELS[r.name] ? esc(REPO_LABELS[r.name]) + ' · ' : ''}${r.stargazers_count ? '★ ' + r.stargazers_count + ' · ' : ''}${ago(r.pushed_at)}</em></a>`).join('');
         $('#ghLive').hidden = false;
       } catch (e) {/* keep static list */ }
     })();
@@ -3885,16 +3939,17 @@
         { t: 'AWS Certified Solutions Architect – Associate', d: 'Next: architecture, networking and cost design', s: 'planned' },
       ],
       // shown until Credly badge IDs are added above
+      // img: badge image in images/badges/ ('' shows a placeholder) · url: your own Credly badge link ('' = no link)
       badges: [
-        { code: '101', t: 'Introduction to Cloud 101', by: 'AWS EDUCATE' },
-        { code: 'λ', t: 'Getting Started with Serverless', by: 'AWS EDUCATE' },
-        { code: 'S3', t: 'Getting Started with Storage', by: 'AWS EDUCATE' },
+        { code: 'λ', t: 'Getting Started with Serverless', by: 'AWS EDUCATE', img: 'images/badges/aws-educate-getting-started-with-serverless.png', url: '' },
+        { code: '101', t: 'Introduction to Cloud 101', by: 'AWS EDUCATE', img: 'images/badges/aws-educate-introduction-to-cloud-101.png', url: '' },
+        { code: 'S3', t: 'Getting Started with Storage', by: 'AWS EDUCATE', img: 'images/badges/aws-educate-getting-started-with-storage.png', url: '' },
       ],
       labs: [
         { t: 'Production AWS at Neeyamo', d: 'Event-driven pipelines on SQS, Spring Boot moved to containers on EC2, multiple RDS clusters, CI/CD.', tags: ['SQS', 'EC2', 'RDS', 'Docker'], s: 'done' },
         { t: 'Portfolio on S3 + CloudFront', d: 'This site as infrastructure as code with AWS CDK, HTTPS via ACM, deployed by GitHub Actions with OIDC.', tags: ['CDK', 'S3', 'CloudFront', 'ACM'], s: 'planned' },
         { t: 'Serverless visitor counter', d: 'API Gateway + Lambda (Java) + DynamoDB, shown live on this page.', tags: ['Lambda', 'API Gateway', 'DynamoDB'], s: 'planned' },
-        { t: 'Mentalist on AWS', d: 'Spring Boot on ECS Fargate, RDS PostgreSQL with pgvector, SQS, ElastiCache and Amazon Bedrock.', tags: ['ECS Fargate', 'RDS', 'Bedrock', 'SQS'], s: 'planned' },
+        { t: 'Risk Radar on AWS', d: 'Spring Boot on ECS Fargate, RDS PostgreSQL with pgvector, SQS, ElastiCache and Amazon Bedrock.', tags: ['ECS Fargate', 'RDS', 'Bedrock', 'SQS'], s: 'planned' },
       ],
     };
 
@@ -3918,7 +3973,12 @@
       } else {
         const tag = CLOUD.credlyProfile ? 'a' : 'div';
         const href = CLOUD.credlyProfile ? ` href="${esc(CLOUD.credlyProfile)}" target="_blank" rel="noopener"` : '';
-        $('#badgeArea').innerHTML = `<div class="badges">${CLOUD.badges.map(b => `<${tag} class="bdg"${href}><span class="hex">${esc(b.code)}</span><span>${esc(b.t)}</span><small>${esc(b.by)}</small></${tag}>`).join('')}</div>`;
+        $('#badgeArea').innerHTML = `<div class="badges">${CLOUD.badges.map(b => {
+          const link = b.url || CLOUD.credlyProfile;
+          const t = link ? 'a' : 'div', h = link ? ` href="${esc(link)}" target="_blank" rel="noopener"` : '';
+          const pic = b.img ? `<img class="bdg-img" src="${esc(b.img)}" alt="${esc(b.t)} badge" width="72" height="72" loading="lazy">` : `<span class="hex">${esc(b.code)}</span>`;
+          return `<${t} class="bdg"${h}>${pic}<span>${esc(b.t)}</span><small>${esc(b.by)}</small>${b.url ? '<em class="bdg-verify">Verify on Credly ↗</em>' : ''}</${t}>`;
+        }).join('')}</div>`;
       }
 
       if (CLOUD.visitorApi) {
@@ -3934,7 +3994,7 @@
        Country outlines: Natural Earth (public domain), simplified.
        ========================================================= */
     const COUNTRIES = {
-      nl: { name: 'Netherlands', city: 'Almere', sub: 'Home base · hybrid in NL, remote worldwide', path: 'M177.4 204.0L168.0 203.4L166.0 202.5L163.9 198.2L164.2 196.8L168.2 191.6L168.1 189.2L170.8 183.2L171.1 180.8L169.9 179.1L162.8 176.3L157.7 170.9L151.4 172.5L147.7 171.3L143.4 167.1L141.8 160.5L140.8 159.5L137.4 163.3L133.8 163.6L132.7 163.0L132.4 160.5L130.3 158.1L125.6 162.4L123.9 162.4L120.6 159.2L118.3 160.1L116.1 162.1L116.9 165.8L115.7 166.5L113.1 166.2L101.7 161.1L94.7 163.2L89.8 160.7L85.7 160.4L80.5 155.1L82.4 152.8L84.3 152.1L91.7 151.6L97.1 153.0L106.9 160.3L111.9 159.3L110.6 157.4L104.5 154.4L101.6 151.7L108.4 150.8L106.6 146.9L99.4 138.4L104.7 127.0L109.4 123.0L115.8 114.5L119.9 107.5L122.9 99.2L127.3 76.5L130.8 68.4L135.3 70.4L141.9 67.2L153.2 58.8L156.6 51.5L159.8 48.1L172.9 41.5L180.0 39.5L208.8 37.4L214.6 44.5L218.0 46.1L223.3 47.2L223.0 64.8L217.7 80.5L217.0 86.3L216.3 87.4L206.2 87.4L204.8 88.4L205.1 91.1L204.0 93.8L204.5 95.7L206.2 97.9L209.4 99.3L214.6 99.1L217.1 103.1L216.5 110.2L214.9 113.9L205.3 121.7L204.9 124.4L208.3 127.9L208.2 128.7L205.9 132.2L197.4 135.7L193.9 135.4L191.2 137.5L184.0 134.0L178.0 136.9L175.7 138.9L175.7 141.3L181.1 149.1L181.1 151.5L185.0 158.3L185.3 160.7L184.0 166.6L180.6 174.7L180.8 177.4L182.9 178.3L182.6 179.4L175.4 186.0L172.7 185.7L172.2 186.7L173.7 189.5L177.9 191.6L179.5 194.4L177.4 204.0ZM110.1 164.6L108.0 169.5L103.0 173.3L97.7 175.7L95.0 175.4L92.2 172.8L89.3 171.5L85.5 170.8L81.3 173.6L78.7 172.2L76.7 165.2L79.6 164.2L85.8 163.8L90.7 165.7L97.0 166.6L101.9 164.0L105.7 166.2L110.1 164.6ZM190.4 33.1L185.0 35.2L183.7 34.8L184.1 34.2L188.8 32.8L190.4 33.1ZM175.0 36.3L167.5 37.3L164.5 35.8L166.6 35.4L173.0 35.3L175.0 36.3ZM143.7 45.7L136.7 50.2L136.1 49.5L140.6 45.5L143.7 45.7ZM152.0 40.8L148.4 41.3L146.8 40.5L155.4 38.0L161.8 37.6L152.0 40.8ZM135.2 60.3L131.5 64.7L128.5 62.5L129.7 59.1L135.2 53.4L135.2 60.3ZM99.5 142.8L103.2 146.1L104.3 148.4L99.6 149.7L94.6 145.6L91.2 146.6L90.0 143.4L93.4 142.3L99.5 142.8ZM205.7 28.7L202.1 28.9L203.2 27.2L206.4 26.0L208.2 26.0L205.7 28.7Z', x: 149.7, y: 104.9 },
+      nl: { name: 'Netherlands', city: 'Almere', sub: 'Home base · open to on-site or hybrid work here', path: 'M177.4 204.0L168.0 203.4L166.0 202.5L163.9 198.2L164.2 196.8L168.2 191.6L168.1 189.2L170.8 183.2L171.1 180.8L169.9 179.1L162.8 176.3L157.7 170.9L151.4 172.5L147.7 171.3L143.4 167.1L141.8 160.5L140.8 159.5L137.4 163.3L133.8 163.6L132.7 163.0L132.4 160.5L130.3 158.1L125.6 162.4L123.9 162.4L120.6 159.2L118.3 160.1L116.1 162.1L116.9 165.8L115.7 166.5L113.1 166.2L101.7 161.1L94.7 163.2L89.8 160.7L85.7 160.4L80.5 155.1L82.4 152.8L84.3 152.1L91.7 151.6L97.1 153.0L106.9 160.3L111.9 159.3L110.6 157.4L104.5 154.4L101.6 151.7L108.4 150.8L106.6 146.9L99.4 138.4L104.7 127.0L109.4 123.0L115.8 114.5L119.9 107.5L122.9 99.2L127.3 76.5L130.8 68.4L135.3 70.4L141.9 67.2L153.2 58.8L156.6 51.5L159.8 48.1L172.9 41.5L180.0 39.5L208.8 37.4L214.6 44.5L218.0 46.1L223.3 47.2L223.0 64.8L217.7 80.5L217.0 86.3L216.3 87.4L206.2 87.4L204.8 88.4L205.1 91.1L204.0 93.8L204.5 95.7L206.2 97.9L209.4 99.3L214.6 99.1L217.1 103.1L216.5 110.2L214.9 113.9L205.3 121.7L204.9 124.4L208.3 127.9L208.2 128.7L205.9 132.2L197.4 135.7L193.9 135.4L191.2 137.5L184.0 134.0L178.0 136.9L175.7 138.9L175.7 141.3L181.1 149.1L181.1 151.5L185.0 158.3L185.3 160.7L184.0 166.6L180.6 174.7L180.8 177.4L182.9 178.3L182.6 179.4L175.4 186.0L172.7 185.7L172.2 186.7L173.7 189.5L177.9 191.6L179.5 194.4L177.4 204.0ZM110.1 164.6L108.0 169.5L103.0 173.3L97.7 175.7L95.0 175.4L92.2 172.8L89.3 171.5L85.5 170.8L81.3 173.6L78.7 172.2L76.7 165.2L79.6 164.2L85.8 163.8L90.7 165.7L97.0 166.6L101.9 164.0L105.7 166.2L110.1 164.6ZM190.4 33.1L185.0 35.2L183.7 34.8L184.1 34.2L188.8 32.8L190.4 33.1ZM175.0 36.3L167.5 37.3L164.5 35.8L166.6 35.4L173.0 35.3L175.0 36.3ZM143.7 45.7L136.7 50.2L136.1 49.5L140.6 45.5L143.7 45.7ZM152.0 40.8L148.4 41.3L146.8 40.5L155.4 38.0L161.8 37.6L152.0 40.8ZM135.2 60.3L131.5 64.7L128.5 62.5L129.7 59.1L135.2 53.4L135.2 60.3ZM99.5 142.8L103.2 146.1L104.3 148.4L99.6 149.7L94.6 145.6L91.2 146.6L90.0 143.4L93.4 142.3L99.5 142.8ZM205.7 28.7L202.1 28.9L203.2 27.2L206.4 26.0L208.2 26.0L205.7 28.7Z', x: 149.7, y: 104.9 },
       in: { name: 'India', city: 'Pune', sub: 'Studied & worked here, 2018 – 2025', path: 'M67.1 98.1L70.3 97.4L70.6 95.2L76.4 96.2L80.3 94.6L81.6 95.7L83.4 94.7L81.2 86.9L79.0 86.6L78.1 85.4L78.4 81.7L74.7 80.2L74.9 77.8L79.8 72.3L82.0 74.2L88.1 72.6L90.8 67.8L94.0 66.0L96.7 60.4L99.2 59.5L99.7 57.3L103.8 53.6L103.4 48.8L107.8 46.3L104.1 44.6L104.0 43.0L102.3 42.9L100.3 40.3L101.1 38.3L100.1 37.0L101.7 35.6L99.7 34.8L99.1 32.9L100.0 31.2L102.0 30.5L110.0 32.1L115.0 30.7L121.8 26.0L123.2 26.1L124.8 31.5L128.5 33.4L127.1 35.2L127.5 38.4L129.4 40.4L129.9 44.5L128.2 45.4L127.0 43.9L125.2 44.4L127.2 47.9L127.2 51.8L129.3 51.3L131.5 53.9L139.9 58.6L136.6 61.7L134.6 67.0L144.9 73.2L153.0 76.3L157.6 75.6L160.5 76.8L161.0 78.4L163.9 80.1L166.4 79.7L167.3 81.1L179.8 82.4L180.7 80.3L179.7 77.8L180.6 72.7L184.4 72.4L184.9 76.6L184.0 77.5L186.3 79.7L189.8 80.5L193.1 79.3L202.5 79.5L203.0 76.8L200.2 75.2L200.5 73.9L205.7 73.2L209.7 68.5L212.6 67.9L217.5 64.3L221.8 66.0L225.5 63.5L227.3 64.7L226.1 66.7L227.8 65.9L228.6 67.7L226.9 69.9L231.4 70.1L232.9 72.5L230.3 75.0L231.5 77.9L229.1 76.5L224.4 78.5L219.9 81.9L220.3 84.5L217.2 89.0L217.9 90.7L214.6 97.9L210.1 96.8L210.3 102.6L209.2 103.2L209.1 108.1L207.7 109.6L206.6 108.7L205.8 109.7L203.9 99.1L202.1 99.1L200.4 103.5L199.3 102.1L198.7 102.7L197.8 99.8L198.9 96.6L201.8 96.0L203.8 91.7L205.2 91.3L202.8 89.9L190.2 89.2L189.3 83.5L187.6 84.8L185.6 82.3L184.5 83.2L181.9 81.3L182.3 82.5L180.3 85.5L185.2 89.4L182.4 89.8L179.9 93.3L183.9 95.5L183.0 99.2L183.9 101.8L185.1 102.2L185.8 111.7L184.7 111.1L184.0 112.1L183.5 108.8L183.1 111.7L181.4 111.1L180.5 111.8L180.9 108.7L179.5 107.2L180.7 108.8L179.5 110.6L174.7 112.7L173.3 114.3L174.0 117.6L172.7 120.0L169.7 122.6L164.2 123.4L163.8 124.5L165.3 124.3L161.5 127.4L157.7 132.5L147.8 139.9L147.2 143.3L144.4 144.7L141.7 144.6L139.9 148.2L138.0 147.4L136.0 148.5L134.7 152.5L136.1 162.3L135.2 160.9L134.7 161.5L136.3 163.1L132.6 175.7L133.5 176.5L133.4 181.9L130.5 182.3L128.3 186.6L128.8 188.0L131.0 188.9L128.5 188.4L125.4 189.4L123.3 193.9L120.2 195.8L114.8 190.7L113.6 184.4L110.0 175.4L105.6 168.0L102.4 156.0L96.5 143.9L93.9 130.4L94.6 128.0L94.4 127.2L93.4 127.7L93.5 126.3L94.5 126.4L93.4 125.9L92.7 123.0L94.0 117.8L92.4 112.9L95.2 111.1L92.0 111.4L92.9 109.7L91.8 109.7L92.0 108.6L93.5 108.1L89.9 107.9L90.4 109.0L89.1 110.7L90.3 112.5L89.0 114.8L83.3 117.4L80.3 116.7L71.7 107.8L72.1 106.9L73.4 107.8L78.5 106.0L80.3 102.8L75.6 104.9L73.2 104.3L69.8 102.2L68.5 99.8L70.6 98.1L67.5 99.7L67.1 98.1ZM206.7 174.4L205.6 172.3L207.0 170.1L207.8 162.3L208.6 161.9L208.6 163.7L206.7 174.4Z', x: 99.4, y: 131.1 },
     };
     (function initGlobe() {
